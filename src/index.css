@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  
+  --color-vedic-bg: #fdfbf7;
+  --color-vedic-ink: #2c2825;
+  --color-vedic-accent: #b85c38;
+  --color-vedic-surface: #f4efe6;
+}
+
+body {
+  background-color: var(--color-vedic-bg);
+  color: var(--color-vedic-ink);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.markdown-body {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+.markdown-body h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--color-vedic-accent);
+}
+.markdown-body h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-vedic-ink);
+}
+.markdown-body h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.markdown-body p {
+  margin-bottom: 1.25rem;
+}
+.markdown-body ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+.markdown-body ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+.markdown-body blockquote {
+  border-left: 4px solid var(--color-vedic-accent);
+  padding-left: 1rem;
+  font-style: italic;
+  color: #5a524b;
+  margin-bottom: 1.25rem;
+  background-color: rgba(184, 92, 56, 0.05);
+  padding: 1rem;
+  border-radius: 0 8px 8px 0;
+}
+
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .page-break {
+    page-break-before: always;
+  }
+}
